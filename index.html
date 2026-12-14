@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="box">
+        <h1>Weather</h1>
+        <input type="text" id="city">
+        <button onclick="GetWeatherCall()">Search</button>
+    </div>
+
+    <img id="loader" style="position: absolute;top:12%;left:48%;z-index: 10;display:none;width:55px"
+        src="https://i.pinimg.com/originals/bb/2b/e4/bb2be42897f57cf55d49af855cb89d2a.gif"
+        alt="">
+
+    <section id="result"></section>
+
+    <script src="index.js"></script>
+</body>
+
+</html>

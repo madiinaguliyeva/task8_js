@@ -1,0 +1,74 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+}
+
+body {
+  background-color: aliceblue;
+  font-family: Arial, sans-serif;
+  padding: 30px;
+}
+
+.box {
+  width: 400px;
+  margin: auto;
+  background-color: white;
+  border: 2px solid lightgray;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 26px;
+  color: dodgerblue;
+  margin-bottom: 12px;
+}
+
+input {
+  width: 68%;
+  padding: 8px;
+  font-size: 16px;
+  border: 2px solid lightgray;
+}
+
+input:focus {
+  border: 2px solid deepskyblue;
+}
+
+button {
+  padding: 8px 15px;
+  font-size: 16px;
+  background-color: dodgerblue;
+  color: white;
+  border: none;
+}
+
+#result {
+  width: 400px;
+  margin: 20px auto;
+}
+
+.card {
+  background-color: white;
+  border: 2px solid lightgray;
+  padding: 20px;
+  text-align: center;
+}
+
+.card-img {
+  width: 80px;
+  height: 80px;
+}
+
+.card-title {
+  font-size: 22px;
+  margin-top: 8px;
+  margin-bottom: 6px;
+}
+
+.card-text {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
